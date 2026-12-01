@@ -78,10 +78,7 @@ jobs:
       - name: Notify release result
         uses: todoist/actions/post-comms-thread-comment@main
         with:
-          comms-client-id: ${{ secrets.COMMS_DOISTBOT_CLIENT_ID }}
-          comms-client-secret: ${{ secrets.COMMS_DOISTBOT_CLIENT_SECRET }}
-          comms-username: ${{ secrets.COMMS_DOISTBOT_USER }}
-          comms-password: ${{ secrets.COMMS_DOISTBOT_PASSWORD }}
+          comms-token: ${{ secrets.DOISTBOT_COMMS_TOKEN }}
           workspace-id: 69
           thread-id: CeA5zVzkbNcCYWgAEyJyZ
           groups: Cbzzm1TrEQNvwRH4VQ9Gt
